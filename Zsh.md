@@ -1,0 +1,10 @@
+# Zsh (shell of choice)
+
+The only terminal shell which doesn't have vowels. Yes, tcsh is TOTALLY not a shell. /s
+Reasons I use it: POSIX, rich plugin ecosystem. Uses zgenom.
+
+## Configuration Tips
+
+- Separate your zsh files. Envvars belong in .zshenv, $PATH shenanigans belong in .zprofile, and other things should go in .zshrc.
+- Starship is amazing, especially if you have a transient prompt engine. Don't delete TRANSIENT_PROMPT_*
+- The order in which I have to load the plugins is extremely delicate. DO NOT TOUCH.
