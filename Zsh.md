@@ -1,7 +1,8 @@
 # Zsh (shell of choice)
 
 The only terminal shell which doesn't have vowels. Yes, tcsh is TOTALLY not a shell. /s
-Reasons I use it: POSIX, rich plugin ecosystem. Uses zgenom.
+
+Reasons I use it: POSIX, rich plugin ecosystem. Uses zgenom. The reason I don't use zinit is because it's too complicated, but you can try. ;)
 
 ## Configuration Tips
 
