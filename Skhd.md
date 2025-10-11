@@ -7,14 +7,23 @@ If anybody knows Zig well enough, go ahead and get rid of some of 'em issues wit
 Basically, the hotkeys you need to know are:
 
 rcmd a => browser
+
 rcmd f => finder
+
 rcmd p => passwords
+
 rcmd s => settings
+
 rcmd return => terminal
+
 rcmd t => themes
+
 rcmd i => install packages
+
 rcmd u => uninstall packages
+
 rcmd b => backgrounds
+
 cmd opt space => menu
 
 Just go ahead and configure it however you like. Oh, and remove all spyware and payware.
