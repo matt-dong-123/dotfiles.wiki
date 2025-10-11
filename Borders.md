@@ -4,8 +4,6 @@ Not much to say here, works with practically anything, just a border around the 
 
 ## Configuration Tips
 
-Don't use this without thinking and auditing it!
-
 This configuration file was basically from the docs, except personalized and integrated with theme-switching.
 
 Again, I'm not giving you the link. Searching on the web is important!
