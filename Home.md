@@ -5,7 +5,7 @@ Welcome to the omacase wiki! I don't like the name, but oh well.
 ## Features
 
 - This repo was inspired by [Omarchy](https://github.com/basecamp/omarchy), so if you're an Omarchy user, this should be quite familiar. The menu system is Super+Alt+Space (cmd+opt+space), just like on Omarchy. I tried to port over as many shell scripts and themes from Omarchy as I can, not just for the sake of it: I actually use them.
-- Some features are currently missing, however: keybind learning is one of them. Be warned: this repo has long existed before Omarchy, and I can't be bothered with changing my habits to Omarchy's keybinds. After all, Omarchy is DHH's custom config, and I'm not DHH. This wiki should act as a solution to that, because I'm too lazy to actually implement a menu for learning keybinds. I mean, who actually is looking at this? Oh I have 11 stars?
+- Some features are currently missing, however: keybind learning is one of them. Be warned: this repo has long existed before Omarchy, and I can't be bothered with changing my habits to Omarchy's keybinds. After all, Omarchy is DHH's custom config, and I'm not DHH. This wiki should act as a solution to that, because I'm too lazy to actually implement a menu for learning keybinds. I mean, who actually is looking at this?
 
 ## Prerequisites
 
