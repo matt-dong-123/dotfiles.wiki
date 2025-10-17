@@ -16,7 +16,7 @@ Welcome to the omacase wiki! I don't like the name, but oh well.
 The readme is for noobs, lazy noobs. You wanna real treat? Here you go:
 
 - Clone the repo. If you didn't do that, I don't know why you are here.
-- Install brew and bundle Brewfile, or manually install the things you want. You got here, you have choices. Oh yeah, don't install the preinstalled spyware. Those are for me only has I have to use them. :(
+- Install brew and bundle Brewfile, or manually install the things you want. You got here, you have choices. Oh yeah, don't install the preinstalled spyware. Those are for me only as I have to use them. :(
 - Install SBarLua.
 - Stow.
 - Copy install script code to terminal.
