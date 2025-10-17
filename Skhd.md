@@ -4,7 +4,7 @@ There are two sets of docs: <https://github.com/koekeishiya/skhd> and <https://g
 
 If anybody knows Zig well enough, go ahead and get rid of some of 'em issues with PRs. Would love to see this project grow.
 
-Basically, the hotkeys you need to know are:
+Here are all of the hotkeys (if you are too lazy to even go check and look at the .config/skhd directory):
 
 rcmd a => browser
 
@@ -23,6 +23,8 @@ rcmd i => install packages
 rcmd u => uninstall packages
 
 rcmd b => backgrounds
+
+rcmd q => toggle kew
 
 cmd opt space => menu
 
