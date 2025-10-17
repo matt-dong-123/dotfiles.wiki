@@ -4,7 +4,7 @@ There are two sets of docs: <https://github.com/koekeishiya/skhd> and <https://g
 
 If anybody knows Zig well enough, go ahead and get rid of some of 'em issues with PRs. Would love to see those projects grow.
 
-Here are all of the hotkeys (if you are too lazy to even go check and look at the .config/skhd directory):
+Here are all of the hotkeys you need (if you are too lazy to even go check and look at the .config/skhd directory):
 
 rcmd a => browser
 
