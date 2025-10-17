@@ -2,7 +2,7 @@
 
 There are two sets of docs: <https://github.com/koekeishiya/skhd> and <https://github.com/jackielii/skhd-zig>. This is the only time where I'll list links to the docs, since it's quite hard to find.
 
-If anybody knows Zig well enough, go ahead and get rid of some of 'em issues with PRs. Would love to see this project grow.
+If anybody knows Zig well enough, go ahead and get rid of some of 'em issues with PRs. Would love to see those projects grow.
 
 Here are all of the hotkeys (if you are too lazy to even go check and look at the .config/skhd directory):
 
