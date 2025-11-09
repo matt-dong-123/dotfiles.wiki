@@ -4,7 +4,7 @@ Alright, this is the big boy. Here's what to do if you want to create a custom t
 
 1. Create omacase/themes/theme-name.
 2. Find a corresponding .tmTheme and put it in .config/bat/themes.
-3. Run `bat cache --rebuild`.
+3. Run `bat cache --build`.
 4. In theme-name, create `bat` which contains `--theme="<name-of-tmTheme>"`
 5. In theme-name, copy `borders` from the default themes. The 0xff values are RGB colors, change those.
 6. Find a corresponding btop theme from <https://github.com/aristocratos/btop/tree/main/themes>. Put it in theme-name and rename it to `btop.theme`.
