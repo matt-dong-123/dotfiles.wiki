@@ -16,6 +16,6 @@ Alright, this is the big boy. Here's what to do if you want to create a custom t
 12. This is the most tedious step. In theme-name, copy `sketchybar.lua` from the default themes. Change all the 0xff values (yes I know).
 13. Go to <https://wezterm.org/colorschemes> and find your theme. In theme-name, copy `wezterm.lua` from the default themes. Change `config.color_scheme` to the EXACT name of your theme.
 14. Go to <https://github.com/yazi-rs/flavors> and find your theme. In theme-name, copy `yazi.toml` from the default themes. Change flavor.dark to your theme, which will be documented in the flavor's docs.
-15. Get a wallpaper which fits your theme. Set it in theme-name as `backgrounds/default.png` (notice the format used). Obviously, you can add more wallpapers.
+15. Get a wallpaper which fits your theme. Set it in theme-name as `backgrounds/default.png` (notice the format used). Obviously, you can add more wallpapers. Tip: If you can't find a wallpaper, use <https://wallrice.xyz/>
 
 Whew! That was a lot. Hopefully you understand. If you didn't, 🤷
